@@ -1,6 +1,6 @@
 # A roll-up counts the children whose relation is empty - `value: null` in `where:`
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7984
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8886
 

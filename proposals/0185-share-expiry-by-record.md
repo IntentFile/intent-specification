@@ -1,6 +1,6 @@
 # A share link's life read from the record - `expiry:` under `share:`
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8620
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8896
 - **Depends on:** [0144](0144-share-link.md) (`share:` on an entity), [0184](0184-notify-share-url.md) (`{shareUrl}` in a notify body)

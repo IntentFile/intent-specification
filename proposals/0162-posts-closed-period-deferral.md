@@ -1,6 +1,6 @@
 # A `posts` row into a closed period waits, and is booked when the period reopens
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8772
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8830
 

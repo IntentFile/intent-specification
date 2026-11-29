@@ -1,6 +1,6 @@
 # A posting adopts only a post it created - its back-reference is system-owned
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7825
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8819
 

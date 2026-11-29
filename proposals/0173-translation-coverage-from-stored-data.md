@@ -1,6 +1,6 @@
 # Missing data translations are counted from the stored translations, not from `languages:`
 
-- **Status:** proposed
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8789
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8848
 

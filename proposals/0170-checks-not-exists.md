@@ -1,6 +1,6 @@
 # A status move refused while a matching row of another entity exists - `checks: kind: notExists`
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issues:** https://github.com/eclipse-dirigible/dirigible/issues/8002,
   https://github.com/eclipse-dirigible/dirigible/issues/8623
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8845
