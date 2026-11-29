@@ -1,6 +1,6 @@
 # A grant that adds its role to a gate and keeps the roles the gate already holds
 
-- **Status:** draft
+- **Status:** released in [1.15](../versions/1.15.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8852
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8853
 - **Builds on:** [0127 - what a deployment's shared roles may not reach](0127-permissions-exclusive-extra-roles-separate-from.md), [0152 - a role the file authors is a role a person can be given](0152-authored-roles-assignable.md)

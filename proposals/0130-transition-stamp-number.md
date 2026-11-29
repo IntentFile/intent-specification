@@ -1,6 +1,6 @@
 # A transition issues the document number - `stamp: number`
 
-- **Status:** draft
+- **Status:** released in [1.15](../versions/1.15.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8493
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8526
 

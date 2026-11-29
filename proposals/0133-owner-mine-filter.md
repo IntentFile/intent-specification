@@ -1,6 +1,6 @@
 # A Mine filter on the regular list - `owner: true` on a to-one relation
 
-- **Status:** draft
+- **Status:** released in [1.15](../versions/1.15.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8499
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8525
 
