@@ -1,6 +1,6 @@
 # A scheduled generation's children take a row rule, and a child the target refuses can be left out
 
-- **Status:** draft
+- **Status:** released in [1.15](../versions/1.15.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8491
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8531
 

@@ -1,6 +1,6 @@
 # A field key in any letter case - `unique: { ignoreCase: true }`
 
-- **Status:** draft
+- **Status:** released in [1.15](../versions/1.15.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8095
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8473
 

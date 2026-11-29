@@ -1,6 +1,6 @@
 # A roll-up keeps a parent field equal to its newest child's value - `op: latest`
 
-- **Status:** draft
+- **Status:** released in [1.15](../versions/1.15.md)
 - **Issue:** https://github.com/IntentFile/intent-specification/issues/219
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/6350, https://github.com/eclipse-dirigible/dirigible/pull/8445
 
