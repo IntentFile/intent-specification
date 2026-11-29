@@ -1,6 +1,6 @@
 # An issued document handed to an outside reader through a link - `share:` on an entity
 
-- **Status:** draft
+- **Status:** released in [1.16](../versions/1.16.md)
 - **Issue:**
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/issues/8613
 

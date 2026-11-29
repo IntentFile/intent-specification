@@ -1,6 +1,6 @@
 # What a value off its pattern is refused with - `patternMessage:` on a field
 
-- **Status:** draft
+- **Status:** released in [1.16](../versions/1.16.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7749
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8654
 

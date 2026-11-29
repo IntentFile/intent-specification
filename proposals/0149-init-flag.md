@@ -1,6 +1,6 @@
 # A relation defaults to the row holding a flag - `init: { flag: }` on a to-one relation
 
-- **Status:** draft
+- **Status:** released in [1.16](../versions/1.16.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8683
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8707
 
