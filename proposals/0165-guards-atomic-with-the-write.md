@@ -1,6 +1,6 @@
 # A status guard and a capacity check hold under concurrency
 
-- **Status:** draft
+- **Status:** released in [1.19](../versions/1.19.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7827
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8813
 

@@ -1,6 +1,6 @@
 # A write made in a translated language keeps the stored base value
 
-- **Status:** draft
+- **Status:** released in [1.19](../versions/1.19.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8735
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8844
 
