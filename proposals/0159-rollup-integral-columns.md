@@ -1,6 +1,6 @@
 # A sum roll-up over integer and long columns
 
-- **Status:** draft
+- **Status:** released in [1.17](../versions/1.17.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7944
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8811
 

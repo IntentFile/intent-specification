@@ -1,6 +1,6 @@
 # A referenced leaf stays a leaf - `leafOnly` holds after the reference lands
 
-- **Status:** draft
+- **Status:** released in [1.17](../versions/1.17.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7826
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8826
 

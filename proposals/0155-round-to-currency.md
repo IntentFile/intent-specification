@@ -1,6 +1,6 @@
 # A money amount is rounded to its currency's minor units
 
-- **Status:** draft
+- **Status:** released in [1.17](../versions/1.17.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8307, https://github.com/eclipse-dirigible/dirigible/issues/8327
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8837
 
