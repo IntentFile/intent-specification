@@ -1,6 +1,6 @@
 # A user task's claim holds its record
 
-- **Status:** draft
+- **Status:** released in [1.16](../versions/1.16.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8461
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8545
 

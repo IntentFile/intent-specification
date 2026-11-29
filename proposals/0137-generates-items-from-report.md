@@ -1,6 +1,6 @@
 # Records generated from a report's rows - `fromReport`: the lines of one document, or one record per row, with `undo`
 
-- **Status:** draft
+- **Status:** released in [1.16](../versions/1.16.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8329
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8534 (items mode),
   https://github.com/eclipse-dirigible/dirigible/pull/8535 (rows mode)
