@@ -1,6 +1,6 @@
 # A duplicate refused at a status gate
 
-- **Status:** draft
+- **Status:** released in [1.19](../versions/1.19.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7750
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8841
 

@@ -1,6 +1,6 @@
 # Every refusal a person reads is a translated catalog entry
 
-- **Status:** draft
+- **Status:** released in [1.19](../versions/1.19.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8775
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8850
 

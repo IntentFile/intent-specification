@@ -1,6 +1,6 @@
 # A self-reference that stays a tree - `tree: true`
 
-- **Status:** draft
+- **Status:** released in [1.19](../versions/1.19.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7988
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8823
 

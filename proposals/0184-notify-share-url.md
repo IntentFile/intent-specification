@@ -1,6 +1,6 @@
 # A share link in a message - `{shareUrl}` in a notify body
 
-- **Status:** proposed
+- **Status:** released in [1.19](../versions/1.19.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8616
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8895
 - **Depends on:** [0144](0144-share-link.md) (`share:` on an entity)
