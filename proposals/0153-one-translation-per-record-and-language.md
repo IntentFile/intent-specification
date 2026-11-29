@@ -1,6 +1,6 @@
 # One translation per record and language, in a lower-case code
 
-- **Status:** draft
+- **Status:** released in [1.17](../versions/1.17.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8794
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8796
 

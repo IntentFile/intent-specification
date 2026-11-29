@@ -1,6 +1,6 @@
 # A default that always exists - `required: true` on a `single` flag
 
-- **Status:** draft
+- **Status:** released in [1.17](../versions/1.17.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8700
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8708
 

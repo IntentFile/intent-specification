@@ -1,6 +1,6 @@
 # A data-language code is two lower-case letters
 
-- **Status:** draft
+- **Status:** released in [1.17](../versions/1.17.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8795
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8800
 
