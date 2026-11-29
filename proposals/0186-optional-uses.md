@@ -1,6 +1,6 @@
 # A dependency that may be absent - `optional:` on a `uses:` entry
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7979
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8897
 

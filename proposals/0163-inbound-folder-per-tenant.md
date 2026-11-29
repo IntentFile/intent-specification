@@ -1,6 +1,6 @@
 # A dropped file lands in one tenant - the inbound folder is per tenant
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8157
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8810
 

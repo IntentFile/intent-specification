@@ -1,6 +1,6 @@
 # A declared reopen whose target another model owns
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7954
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8889
 - **Builds on:** [0024 - a retired target stops blocking its source](0024-supersede-a-retired-target.md), [0025 - a declared reopen](0025-declared-reopen-on-retire.md)

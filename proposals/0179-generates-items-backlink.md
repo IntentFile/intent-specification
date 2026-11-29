@@ -1,6 +1,6 @@
 # A create-from marks each source row it consumed, and never consumes it again
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7956
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8888
 - **Builds on:** the create-from's source-row rule (`items.where` / `items.refuse`), the `whenTargetDeleted` rule of a to-one relation

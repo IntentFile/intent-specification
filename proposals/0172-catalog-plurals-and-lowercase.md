@@ -1,6 +1,6 @@
 # A catalog message picks its plural form by the count and may lower-case a label inside a sentence
 
-- **Status:** proposed
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8777
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8847
 

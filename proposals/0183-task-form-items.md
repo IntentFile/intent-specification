@@ -1,6 +1,6 @@
 # A task form shows the lines of the record it is about - `items:` on a form
 
-- **Status:** draft
+- **Status:** released in [1.18](../versions/1.18.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7907
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8892
 
