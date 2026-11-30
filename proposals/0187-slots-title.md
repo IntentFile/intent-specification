@@ -2,7 +2,7 @@
 
 - **Status:** draft
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8936
-- **Implementation:** (the reference implementation PR, linked below once open)
+- **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8939
 
 ## The problem
 
@@ -48,7 +48,7 @@ no equivalent.
 ## Prior art / workarounds
 
 `calendar.title` on the calendar view. Without the key, a module could only rename the entity.
-Reference implementation: https://github.com/eclipse-dirigible/dirigible/issues/8936.
+Reference implementation: https://github.com/eclipse-dirigible/dirigible/pull/8939.
 
 ## Specification text
 
