@@ -2,7 +2,7 @@
 
 - **Status:** draft
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9079
-- **Implementation:** https://github.com/eclipse-dirigible/dirigible/tree/issue-9079-check-submitted-value
+- **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9226
 
 ## The problem
 
