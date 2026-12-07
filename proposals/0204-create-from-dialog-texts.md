@@ -2,7 +2,7 @@
 
 - **Status:** draft
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9197
-- **Implementation:** https://github.com/eclipse-dirigible/dirigible/issues/9197
+- **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9225
 
 ## The problem
 
