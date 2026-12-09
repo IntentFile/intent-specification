@@ -2,7 +2,7 @@
 
 - **Status:** draft
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9249
-- **Implementation:** IMPLEMENTATION_PR
+- **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9256
 
 ## The problem
 
@@ -62,7 +62,7 @@ host, a relative path or a `javascript:` value is stored as readily as an addres
 - A `pattern:` can check the shape, but the value is still shown as text.
 - A hand-written page renders the link, and has to be kept in step with the model by hand.
 
-Reference implementation: IMPLEMENTATION_PR.
+Reference implementation: https://github.com/eclipse-dirigible/dirigible/pull/9256.
 
 ## Specification text
 
