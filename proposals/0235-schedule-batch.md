@@ -42,9 +42,10 @@ schedules:
 ## Edge rules
 
 - `batch` below 1 is refused when the intent is read; so is `batch` with a `delegate`.
-- The position of a pass may be kept in memory: a restart ends the pass and the rest waits for the
-  next cron tick. This is why `generate.unique:` is the natural companion - the new pass handles
-  nothing twice.
+- The position of a pass is kept durably, per schedule and tenant: a restart resumes the pass after
+  the last key handled, and every instance continues the same pass. A tick interrupted inside a batch
+  handles that batch again, and the `cron` tick starts a new pass at the first key - which is why
+  `generate.unique:` is the natural companion: a row met again is a no-op.
 - A schedule without `batch` generates exactly as before.
 
 ## Prior art / workarounds
@@ -92,8 +93,9 @@ that declares `batch:` SHOULD declare a `generate.unique:` key, which makes a ro
 > its own iteration. A conforming generator MUST handle at most `batch` rows in one tick, selected in
 > ascending order of the source's key, and MUST continue an unfinished pass with following ticks that
 > select after the last key handled, until a tick selects fewer than `batch` rows; a tick of one
-> tenant MUST NOT overlap another tick of the same schedule in that tenant. It MAY keep the position
-> of a pass in memory, so that a restart ends the pass, the rest waiting for the next `cron` tick. A
-> schedule without `batch` MUST behave as before.
+> tenant MUST NOT overlap another tick of the same schedule in that tenant. It MUST keep the position
+> of a pass durably, per schedule and tenant, so that a restart resumes the pass after the last key
+> handled and every instance of the application continues the same pass; two instances MUST NOT
+> handle the same batch of one pass. A schedule without `batch` MUST behave as before.
 
 **DSL index:** `schedules[].batch` - bound one tick to a number of rows, continued by following ticks.
