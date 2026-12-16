@@ -54,6 +54,13 @@ entities:
   field or a string field.
 - Where nothing resolves, the screens still fall back to the target's key, as before; what they show
   does not change.
+- A field that is `sensitive` or limited by `visibleTo` is never the fallback label (the fourth step,
+  or a `show:` entry) of a printed document or of the lookup of a prompt, which are read by people the
+  field is withheld from; a target whose only string field is such a field is treated as having no
+  label. The screens keep labelling by it, as they always have.
+- The text a prompt's to-one lookup offers follows the same chain (including the relation's `show:`),
+  so it no longer falls back to the key for a target with a plain string field. A task's subject is
+  not widened: it names a record only by its `label:`, `name` or `function: DocumentTitle` field.
 
 ## Edge rules
 
@@ -63,7 +70,7 @@ entities:
 - A relation to a target of another model keeps the convention of the model that owns it.
 - A relation left out of a printed document because its target has no label MUST be reported by the
   generation.
-- A template that is already written is never regenerated over (see the printable documents section).
+- A template that is already written is never regenerated over (see the printable documents section): a project generated earlier gets the column only by deleting or editing its print template.
 
 ## Prior art / workarounds
 
@@ -83,11 +90,13 @@ to-one relation by its **label**: the one text the application shows that target
 relation is displayed. It is, in this order: the target's `label:` expression; else its `name` field;
 else its `function: DocumentTitle` field; else its first string field that is not a `text` field.
 Where the target has neither a `label:` nor a `name` field, the first entry of the relation's `show:`
-that is a field of the target comes before the last two steps.
+that is a field of the target comes before the last two steps. A field that is `sensitive` or limited
+by `visibleTo` is not used for the last two steps, because a printed document is read by people it is
+withheld from.
 
 > **Normative.**
 > A generator MUST label a to-one relation's target in a printed document by the same property it
-> labels it by on screen, and MUST NOT print the target's key in its place. A relation whose target
+> labels it by on screen, except that a `sensitive` or role-restricted field MUST NOT be the fallback label, and MUST NOT print the target's key in its place. A relation whose target
 > resolves no label MUST be left out of the generated print template, and the generation MUST report
 > it, naming the document, the relation and what would label the target. A relation to a target of
 > another model is labelled by the model that owns it.
@@ -96,4 +105,4 @@ that is a field of the target comes before the last two steps.
 
 | Construct | What it does |
 | --- | --- |
-| [a to-one relation's label in a print](#what-a-relation-is-printed-by) | the relation is printed by the text the screens show it by - `label:`, `name`, `DocumentTitle`, first string field, with `show:` before the last two where the target has no name; none resolves: left out and reported |
+| [a to-one relation's label in a print](#what-a-relation-is-printed-by) | the relation is printed by the text the screens show it by - `label:`, `name`, `DocumentTitle`, first string field, with `show:` before the last two where the target has no name; none resolves (or only a restricted string does): left out and reported |
