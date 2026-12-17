@@ -90,6 +90,11 @@ tools:
   or create-from or not: an operation that changes data is not offered as a tool by this construct.
 - `endpoint` names hand-written code of the application; one tool per endpoint. Who may call it is
   the endpoint's own rule.
+- Hand-written code is its author's: a generator creates the endpoint when it is missing and never
+  rewrites one that exists. What an assistant is shown is therefore the name and the description the
+  code declares, and a generation that finds them different from the file's says so, naming the tool,
+  the endpoint and both descriptions - a description changed only in the file would otherwise never
+  reach an assistant.
 - There is no permission token for a tool: its permission is the read permission of its source.
 
 ## Prior art / workarounds
@@ -154,11 +159,19 @@ fields:
   - { name: taxNumber, type: string, tools: false }
 ```
 
+A tool answered by an `endpoint` is offered as its hand-written code declares it. A generator creates
+that code when it is missing, with the tool's `name` and `description`, and never rewrites it
+afterwards: when the code declares another description than the file, or no tool of that name, the
+generation reports it and leaves the code as it is.
+
 A tool only reads. An operation that changes data is not offered by this construct.
 
 > **Normative.**
 > A conforming generator MUST offer to an assistant exactly the tools the file declares, each under
-> its `name` and with its `description`, and MUST offer none for a file without `tools:`. `name` MUST
+> its `name` and with its `description`, and MUST offer none for a file without `tools:`. A tool
+> answered by an `endpoint` is the exception to the description: it is offered as its hand-written
+> code declares it; a generator MUST NOT overwrite that code once it exists, and MUST report a tool
+> whose `name` that code does not declare or whose `description` it declares differently. `name` MUST
 > match `[a-z][a-z0-9]*(_[a-z][a-z0-9]*)*`, be at most 64 characters and be unique among the file's
 > tools; `description` MUST be present. A tool MUST declare exactly one of `read`, `search`, `report`
 > and `endpoint`; `by` and `text` MUST appear only on a `search`, and `fields` only on a `read` or a
