@@ -2,7 +2,7 @@
 
 - **Status:** draft
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9492
-- **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/IMPLEMENTATION
+- **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9513
 
 ## The problem
 
@@ -37,7 +37,7 @@ No new key. `id:` on a check keeps its meaning.
 ## Prior art / workarounds
 
 An `id:` on every translated check. Reference implementation:
-https://github.com/eclipse-dirigible/dirigible/pull/IMPLEMENTATION.
+https://github.com/eclipse-dirigible/dirigible/pull/9513.
 
 ## Specification text
 
