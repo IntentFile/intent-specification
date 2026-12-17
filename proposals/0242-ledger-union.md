@@ -3,7 +3,7 @@
 - **Status:** draft
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9336
 - **Implementation:** pending
-- **Builds on:** proposal 0226 (a union under `kind: balance | statement`) and the `opening: true` member key of the same line of work
+- **Builds on:** proposal 0226 (a union under `kind: balance | statement`) and proposal 0241 (the `opening: true` member key, defined there and not redefined here)
 
 ## The problem
 
@@ -35,8 +35,8 @@ reports:
   (`date`, `debit`, `credit`, pass-through `columns:`). `account:` names a to-one column that every member
   passes through. The report's per-line `columns:` read the union's logical columns (`source`, `date`, a
   pass-through).
-- A member marked `opening: true` is an opening-balance register and MUST be dated `startOfYear(<integer
-  field>)`. Its rows belong to the opening row of any window that starts on or after their date, and are
+- The `opening: true` member of proposal 0241 is accepted under `kind: ledger` as well (0241 refuses it outside
+  `balance | statement`; this proposal widens that rule to `ledger`), with the same date rule. Its rows belong to the opening row of any window that starts on or after their date, and are
   lines of a window that starts before it. Every other member's rows are opening when dated before the
   window's From date.
 - The card has one deterministic order: by date, then the register's rows, then the other members in the
@@ -52,6 +52,8 @@ reports:
 - `account` MUST name a to-one column the members pass through. The generator's ordering columns are
   reserved names for pass-through columns under a ledger union.
 - A member that is not marked `opening: true` is an ordinary dated line, a `startOfYear(...)` date included.
+- 0241's edge rule "`opening: true` MUST be refused outside `kind: balance` or `kind: statement`" now reads
+  "outside `kind: balance`, `statement` or `ledger`".
 
 ## Prior art / workarounds
 
@@ -71,8 +73,8 @@ primary key, and its running balance is continuous across the members.
 > **Normative.**
 > A `kind: ledger` report MAY declare `union:` in place of `source:`. Every member MUST have a primary key and
 > map `date`, `debit` and `credit`; `account` MUST name a column every member passes through. A member with
-> `opening: true` MUST be dated `startOfYear(<field>)` over an integer field, and its rows MUST be counted in
-> the opening row of a window whose From date is on or after their date. A generator MUST order the rows by
+> `opening: true` (proposal 0241) is accepted here and its rows MUST be counted in the opening row of a window
+> whose From date is on or after their date. A generator MUST order the rows by
 > date, then rows of an opening register, then members in declaration order, then the member's document and
 > key, and MUST compute the running balance in that order. A generator MUST refuse `correspondence` and
 > `cashAccounts` over a union.
