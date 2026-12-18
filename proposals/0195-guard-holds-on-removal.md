@@ -1,6 +1,6 @@
 # A guard holds for a row that leaves its group - a delete, a cascade, a move
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8965
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9110
 

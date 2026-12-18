@@ -1,6 +1,6 @@
 # A prompt's answer is held to its field's rules
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8978, https://github.com/eclipse-dirigible/dirigible/issues/9009
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9118
 

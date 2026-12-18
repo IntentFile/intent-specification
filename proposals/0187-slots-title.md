@@ -1,6 +1,6 @@
 # What a booked slot reads as - `title:` on a `slots:` descriptor
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8936
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/8939
 

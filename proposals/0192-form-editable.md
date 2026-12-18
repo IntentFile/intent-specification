@@ -1,6 +1,6 @@
 # The fields a task form writes back - `editable:` on a form
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:**
 - **Implementation:** Eclipse Dirigible - already implemented. The write-back held to the entity's
   rules inside the completion: https://github.com/eclipse-dirigible/dirigible/issues/7552

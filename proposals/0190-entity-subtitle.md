@@ -1,6 +1,6 @@
 # The line under the record page's title - `subtitle:` on an entity
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8370
 - **Implementation:** Eclipse Dirigible - already implemented,
   https://github.com/eclipse-dirigible/dirigible/pull/8384
