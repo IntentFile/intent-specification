@@ -1,6 +1,6 @@
 # The delivery channel of a notify block - `channel:`
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:**
 - **Implementation:** Eclipse Dirigible - already implemented: the key is read on every notify block
   and checked at parse.

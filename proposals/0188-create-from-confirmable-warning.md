@@ -1,6 +1,6 @@
 # A warning a create-from asks before it runs
 
-- **Status:** proposed
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9050
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9070
 

@@ -1,6 +1,6 @@
 # What an application offers to assistants - `tools:`
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9351
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9493
 

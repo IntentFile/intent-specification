@@ -1,6 +1,6 @@
 # A report over several entities - `union:` on a report
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7946
 - **Implementation:** Eclipse Dirigible - already implemented:
   https://github.com/eclipse-dirigible/dirigible/pull/8543 (the union), extended by
