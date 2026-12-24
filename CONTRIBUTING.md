@@ -11,7 +11,7 @@ accepted under the repository's [Apache 2.0 license](LICENSE).
 
 | Content | Where |
 | --- | --- |
-| The normative specification | `versions/<version>.md` (the current version is listed in the README) |
+| The normative specification | `versions/<version>/` - a `README.md` with the version header and the table of contents, and one file per area, all under the one version number (the current version is listed in the README; a version before 1.23 is a single file, `versions/<version>.md`) |
 | Change proposals — every semantic change, before it is released | `proposals/NNNN-*.md` |
 | Complete example `.intent` files | `examples/` |
 | The rendered website | the separate [intentfile.github.io](https://github.com/IntentFile/intentfile.github.io) repository |
@@ -66,7 +66,8 @@ citable reference, and the implementation's own documentation says so.
 
 A release is one pull request, opened when the maintainers decide there is enough to release:
 
-1. Copy the current `versions/<current>.md` to `versions/<next>.md`.
+1. Copy the current `versions/<current>/` to `versions/<next>/`. Every area file is copied, changed or
+   not: a version is complete in its own directory, and no file has a version of its own.
 2. Fold in **every proposal whose status is `accepted`**, each at the anchor its proposal names.
    Nothing else goes in — an unaccepted proposal is not "nearly there", it is not in.
 3. Update *Appendix A: DSL index* for every construct folded in, and add or update the examples
@@ -74,8 +75,8 @@ A release is one pull request, opened when the maintainers decide there is enoug
 4. Flip each folded proposal's status to `released in <next>` and link the version.
 5. Update the README's version table: the new version becomes current, the previous one
    `superseded`.
-6. Leave every earlier `versions/*.md` **byte-identical**. A release adds a file; it never
-   edits one.
+6. Leave every earlier version under `versions/` **byte-identical**. A release adds a version; it
+   never edits one.
 
 After the merge, the website repository renders the new current version. Between releases the
 site is stable, because the specification is.

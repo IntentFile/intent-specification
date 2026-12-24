@@ -7,7 +7,7 @@ labels: editorial
 
 ## Location
 
-<!-- Section of versions/<current>.md, e.g. "Entities & fields > checks" -->
+<!-- File and section of versions/<current>/, e.g. "Entities & fields > checks" -->
 
 ## What is wrong or unclear
 
