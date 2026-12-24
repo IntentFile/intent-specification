@@ -1,6 +1,6 @@
 # One e-mail layout that notify blocks share - `mailLayouts`
 
-- **Status:** draft
+- **Status:** released in [1.22](../versions/1.22.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9251
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9258
 

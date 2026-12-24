@@ -1,6 +1,6 @@
 # A report field of another model keeps its owner's type
 
-- **Status:** draft
+- **Status:** released in [1.22](../versions/1.22.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9076
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9237
 

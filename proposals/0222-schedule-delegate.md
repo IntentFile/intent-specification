@@ -1,6 +1,6 @@
 # A schedule that runs a delegate - `schedules[].delegate`, and a cron read from configuration
 
-- **Status:** draft
+- **Status:** released in [1.22](../versions/1.22.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9253
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9259
 

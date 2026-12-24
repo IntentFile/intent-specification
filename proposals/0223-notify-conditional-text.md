@@ -1,6 +1,6 @@
 # A line that depends on the record - `{#if}` blocks in a notify text
 
-- **Status:** draft
+- **Status:** released in [1.22](../versions/1.22.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9252
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9260
 

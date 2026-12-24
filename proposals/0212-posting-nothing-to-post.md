@@ -1,6 +1,6 @@
 # A source that derives no posting item is not posted
 
-- **Status:** draft
+- **Status:** released in [1.22](../versions/1.22.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9071
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9238
 - **Amends:** [0032 - an amended source rewrites its posting](0032-amended-source-rewrites-its-posting.md), [0075 - an `onCreate` posting follows its source](0075-on-create-posting-follows-its-source.md), [0113 - the post is the live one](0113-posting-live-entry-after-reject-or-reverse.md)

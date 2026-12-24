@@ -1,6 +1,6 @@
 # A user task the outside world can overtake - `endOn:`
 
-- **Status:** draft
+- **Status:** released in [1.22](../versions/1.22.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9247
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9255
 
