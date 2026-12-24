@@ -1,6 +1,6 @@
 # An opening register in a balance union - `opening: true` on a union member
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9472
 - **Implementation:** pending
 - **Builds on:** proposal 0226 (an opening-balance register under `kind: balance | statement`)

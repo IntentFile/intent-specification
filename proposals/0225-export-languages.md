@@ -1,6 +1,6 @@
 # The language of an export's file is declared by the export and chosen per run
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9159
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9294
 - **Amends:** [0080 - exports](0080-exports-file-over-a-query.md)

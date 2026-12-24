@@ -1,6 +1,6 @@
 # A total its column cannot hold and a slot the window refuses are named by their labels, in the reader's language
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9491
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9507
 - **Amends:** [0116 - rollup overflow refused](0116-rollup-overflow-refused.md), [0100 - slots enforced](0100-slots-enforced.md)

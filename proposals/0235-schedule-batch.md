@@ -1,6 +1,6 @@
 # A schedule's tick can be bounded - `batch:` on a `schedules` entry
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9327
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/issues/9327
 

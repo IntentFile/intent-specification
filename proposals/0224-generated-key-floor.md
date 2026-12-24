@@ -1,6 +1,6 @@
 # Where generated keys start - `generated: { from }` on a primary key
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9275
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9281
 

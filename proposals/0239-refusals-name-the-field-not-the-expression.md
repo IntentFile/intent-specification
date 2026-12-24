@@ -1,6 +1,6 @@
 # A cross-model `agree`, a transition's `when:` and a taken slot are refused in the reader's language, naming the field and never the expression
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9359
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9372
 - **Amends:** [0061 - checks: agree](0061-checks-agree.md), [0100 - slots enforced](0100-slots-enforced.md)

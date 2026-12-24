@@ -1,6 +1,6 @@
 # An import's and an export's refusals are in the reader's language, and a failed export run is a conflict
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9276
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9278
 - **Amends:** [0079 - imports](0079-imports-file-into-rows.md), [0080 - exports](0080-exports-file-over-a-query.md)
