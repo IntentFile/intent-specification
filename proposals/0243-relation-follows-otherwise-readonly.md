@@ -1,6 +1,6 @@
 # A following to-one with a fallback, and a read-only following to-one
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9475
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9487
 - **Builds on:** [0238 - a to-one that follows a lookup](0238-relation-follows.md)

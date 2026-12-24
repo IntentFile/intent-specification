@@ -1,6 +1,6 @@
 # A to-one's `show:` labels its picker when the target has no name
 
-- **Status:** proposed
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9320
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pulls?q=9320
 

@@ -1,6 +1,6 @@
 # A ledger report over the posted lines and an opening-balance register - `union:` under `kind: balance | statement`
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8298
 - **Implementation:** pending
 

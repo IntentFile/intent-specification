@@ -1,6 +1,6 @@
 # An account card over the posted lines and an opening-balance register - `union:` under `kind: ledger`
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9336
 - **Implementation:** pending
 - **Builds on:** proposal 0226 (a union under `kind: balance | statement`) and proposal 0241 (the `opening: true` member key, defined there and not redefined here)

@@ -1,6 +1,6 @@
 # A to-one relation is printed by the text the screens show it by
 
-- **Status:** proposed
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/IntentFile/intent-specification/issues/334
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9431
 

@@ -109,9 +109,11 @@ class Fold:
 
     @staticmethod
     def quote_wrap(text, width=100):
-        """Wrap prose as a `> `-quoted block, ~100 columns like the rest of the document."""
+        """Wrap prose as a `> `-quoted block, ~100 columns like the rest of the document. An inline
+        code span and a link are never split across lines."""
+        text = re.sub(r"`[^`\n]*`|\[[^\]\n]*\]\([^)\n]*\)", lambda m: m.group(0).replace(" ", "\x00"), text)
         return "\n".join("> " + l for l in textwrap.wrap(
-            text, width - 2, break_long_words=False, break_on_hyphens=False))
+            text, width - 2, break_long_words=False, break_on_hyphens=False)).replace("\x00", " ")
 
     def write(self):
         out, files = spec_files.write(self.root, self.next, self.doc)

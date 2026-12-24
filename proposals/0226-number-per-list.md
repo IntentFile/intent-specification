@@ -1,6 +1,6 @@
 # A series partitioned by several relations - `per: [A, B]`
 
-- **Status:** draft
+- **Status:** released in [1.24](../versions/1.24/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9322
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/issues/9322
 
