@@ -1,6 +1,6 @@
 # A user task for more than one role - `assignee` as a list of candidate groups
 
-- **Status:** draft
+- **Status:** released in [1.22](../versions/1.22.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9250
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9254
 
