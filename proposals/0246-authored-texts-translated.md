@@ -1,6 +1,6 @@
 # A calling action's dialog, a field's help line and the application's title are translated like a label
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9495
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9512
 - **Amends:** [0204 - create-from dialog texts](https://github.com/IntentFile/intent-specification/pull/310)

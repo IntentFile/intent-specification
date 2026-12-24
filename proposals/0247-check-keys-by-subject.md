@@ -1,6 +1,6 @@
 # A check keeps its translation and its warning code when the checks around it change
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9492
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9513
 

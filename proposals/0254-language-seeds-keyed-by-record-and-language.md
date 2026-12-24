@@ -1,6 +1,6 @@
 # Two translation seeds of one entity are two sets of translations
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9595
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9600
 

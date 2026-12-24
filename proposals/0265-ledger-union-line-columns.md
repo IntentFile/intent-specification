@@ -1,6 +1,6 @@
 # An account card over a union keeps its per-line columns - scalar `columns:` and `correspondence:` under `kind: ledger`
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9567
 - **Implementation:** pending
 - **Builds on:** proposal 0191 (a report over a union, its pass-through `columns:`), proposal 0242 (`union:` under `kind: ledger`)

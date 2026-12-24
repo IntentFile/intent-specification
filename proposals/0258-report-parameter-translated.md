@@ -1,6 +1,6 @@
 # A report parameter on a translated column searches what the column shows
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9610
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9613
 
