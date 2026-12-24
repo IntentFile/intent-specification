@@ -1,6 +1,6 @@
 ---
 name: release-spec-version
-description: Cut a new version of the Intent File specification from the proposals merged since the last release - copy versions/<current>/ to versions/<next>/ (one file per area, one version for all of them), fold each proposal's Specification text in at its anchor, update Appendix A, write the version header, flip the proposal statuses, update the README, check it, and open the release PR. Use this whenever someone in the intent-specification repo asks to "create a new spec from the merged proposals", "cut 1.NN", "release the spec", "consolidate the proposals into a version", "fold the proposals", or asks what is waiting to be released - even if they don't say "release".
+description: Cut a new version of the Intent File specification from the proposals merged since the last release - copy versions/<current>/ to versions/<next>/ (one file per area, one version for all of them), fold each proposal's Specification text in at its anchor, update Appendix A, write the version header, flip the proposal statuses, update the README, check it, open the release PR, and bring the website (intentfile.github.io) to the same version by merging the website PRs of the folded proposals. Use this whenever someone in the intent-specification repo asks to "create a new spec from the merged proposals", "cut 1.NN", "release the spec", "consolidate the proposals into a version", "fold the proposals", or asks what is waiting to be released - even if they don't say "release".
 ---
 
 # Releasing a version of the Intent File specification
@@ -17,6 +17,7 @@ Bundled scripts (in `scripts/`, run from the repo root):
 | `unreleased.py [REF]` | the current version, plus every proposal on `REF` (default `origin/main`) whose status is not `released in`, with its implementation link |
 | `spec_files.py` | a version directory as ONE working document and back: `load()` joins the area files, `write()` splits them, rewrites cross-file links and regenerates the table of contents |
 | `fold_lib.py` | a `Fold` class for your fold script: proposal-text extraction, anchor edits that assert exactly one match, Appendix row edits, header replacement, quoted-block rewrapping |
+| `website_prs.py [PROPOSAL ...]` | the website PR that documents each folded proposal, and its state; exits non-zero while any is unmerged or missing |
 | `check_version.py NEW [PREV [REF]]` | unresolved `#anchor` links, duplicate heading slugs, en dashes, proposal numbers, vendor names, and whether PREV is still identical to REF |
 
 ## 1. Take stock
@@ -38,6 +39,9 @@ gh pr list --state open --search "spec: version in:title"
   unmerged, it is the maintainers' call whether to fold that proposal now. Fold it only after
   saying so prominently in the PR (see the 1.19 PR, #288, for the "Read this first" table). By
   default, hold it back and tell the user.
+- **Look at the website's open PRs** (`gh pr list -R IntentFile/intentfile.github.io`). Each
+  proposal has a website PR that documents it. The ones for the proposals you fold are merged as
+  part of this release (step 9); the ones for proposals you hold back stay open.
 - **Check whether the current version was amended after it was cut**
   (`git log origin/main -- versions/<current>`). Copying from `origin/main` carries those
   amendments forward, which is what you want.
@@ -212,8 +216,47 @@ Push the branch and open the PR against `main`. Model the body on #344 (1.20) an
   literally says, and why. Reviewers read the fold against each proposal (CONTRIBUTING requires
   it), so an unexplained difference looks like a mistake.
 - **Checks.** The output of `check_version.py`.
-- **Follow-up.** The website (intentfile.github.io) carries the version in two places: line 8 of
-  `docs/spec/index.md`, and the nav badge in `docs/.vitepress/config.mjs`.
+- **Website.** The website PRs this release merges, and the PR that moves the website's version
+  (step 9).
 
-Report the PR URL and stop. Maintainers merge release PRs. After the merge, remove the worktree
-(`git worktree remove ../wt-spec-v<NNN>`) and delete the branch.
+Report the PR URL. Maintainers merge release PRs, unless the user asked you to merge it. After the
+merge, remove the worktree (`git worktree remove ../wt-spec-v<NNN>`) and delete the branch.
+
+## 9. Bring the website to the same version
+
+A release is not done until the website (`IntentFile/intentfile.github.io`, rendered at
+intentfile.org) documents everything the version folds and names the version. Always do this
+step; don't leave it as a follow-up.
+
+```bash
+python3 .claude/skills/release-spec-version/scripts/website_prs.py
+```
+
+It lists, for every proposal the release marks `released in <next>`, the website PR that documents
+it. Work in a worktree of the website repository, off its `origin/main`.
+
+1. **Merge the website PRs of the folded proposals.** They touch the same pages and the same
+   reference table, so they conflict with one another once a few have merged. When there are more
+   than a handful, don't merge them one at a time on GitHub: fetch the PR heads
+   (`git fetch origin '+refs/pull/*/head:refs/remotes/pr/*'`), merge each into one branch with
+   `git merge --no-ff pr/<n>` in number order, resolve the conflicts, push the branch and merge it
+   with a **merge commit**. GitHub then marks every one of those PRs as merged. (Website PR #189
+   did this for 66 PRs.) Two additions at the same place keep both; two edits of the same table row
+   keep both clauses.
+2. **A proposal with no website PR** is not documented yet. Write its page text from the version
+   you just folded, in the page named like the area file that holds it.
+3. **Leave the PRs of held-back proposals open.** A website PR whose proposal is not in this
+   release is not merged by it.
+4. **Move the version**, in one website PR: line 8 of `docs/spec/index.md` (the version and the
+   link to `versions/<next>`), and the nav badge in `docs/.vitepress/config.mjs`.
+5. **Check**: `npm run docs:build` passes, and `website_prs.py` prints `0 to do`.
+
+The website's specification pages carry the names of the version's area files (`fields.md`,
+`checks.md`, `schedules.md`, ...). `docs/spec/entities.md`, `presentation.md` and `glue.md` are
+chapter pages that list them, and `docs/.vitepress/theme/moved.json` sends a section's old address
+to its page. A new area file in the specification is a new page there: add it to the sidebar in
+`config.mjs`, to the table in `docs/spec/index.md`, and to its chapter page.
+
+Merge the version PR of step 4 only after the release PR has merged, so the website never names a
+version that does not exist yet. Merge the website PRs of step 1 as soon as they are ready: the
+proposals they document are already merged.
