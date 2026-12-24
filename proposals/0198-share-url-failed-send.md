@@ -1,6 +1,6 @@
 # A link for a message that was not sent - `{shareUrl}` on a failed delivery
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9028
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9119
 - **Amends:** [0184](0184-notify-share-url.md) (`{shareUrl}` in a notify body)

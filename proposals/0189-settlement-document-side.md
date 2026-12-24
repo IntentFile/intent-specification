@@ -1,6 +1,6 @@
 # settlements: the document side of an allocation, and what makes a document payable
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7668
 - **Implementation:** Eclipse Dirigible - already implemented; the document-side step's payable test
   is https://github.com/eclipse-dirigible/dirigible/pull/7671

@@ -1,6 +1,6 @@
 # A settlement follows a document that moves to another payer
 
-- **Status:** draft
+- **Status:** released in [1.20](../versions/1.20.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8964
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9112
 - **Depends on:** [0021](0021-settlement-recompute-on-correction.md) (the payment-side run),
