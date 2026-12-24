@@ -1,6 +1,6 @@
 # A source stays processed only while its generated output exists - a deleted line or target frees it
 
-- **Status:** draft
+- **Status:** released in [1.21](../versions/1.21.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8977
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9120
 - **Builds on:** [0179 - a create-from marks each source row it consumed](0179-generates-items-backlink.md), [0025 - a declared reopen](0025-declared-reopen-on-retire.md), [0180 - a declared reopen whose target another model owns](0180-reopen-cross-model-target.md)
