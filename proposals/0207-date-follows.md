@@ -1,6 +1,6 @@
 # A date that follows another date plus a number of days, until the user edits it
 
-- **Status:** draft
+- **Status:** released in [1.21](../versions/1.21.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9210
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9228
 

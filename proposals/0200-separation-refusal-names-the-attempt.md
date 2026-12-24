@@ -1,6 +1,6 @@
 # A separation refusal is a conflict that names what was attempted, in the user's language
 
-- **Status:** draft
+- **Status:** released in [1.21](../versions/1.21.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/8734
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9168
 - **Amends:** [0121 - an approval refuses its submitter](0121-approval-refuses-submitter.md), [0127 - `separateFrom`](0127-permissions-exclusive-extra-roles-separate-from.md)

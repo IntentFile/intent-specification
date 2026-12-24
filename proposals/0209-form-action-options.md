@@ -1,6 +1,6 @@
 # A form's action says when it is offered, what it is called and what it does - the object form of `forms[].actions`
 
-- **Status:** draft
+- **Status:** released in [1.21](../versions/1.21.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9196
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9224
 

@@ -1,6 +1,6 @@
 # Banners on a document's page - shown while it is edited too
 
-- **Status:** draft
+- **Status:** released in [1.21](../versions/1.21.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9205
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9217
 

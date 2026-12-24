@@ -1,6 +1,6 @@
 # createItems - a plain create copies the lines of the document it names
 
-- **Status:** draft
+- **Status:** released in [1.21](../versions/1.21.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9194
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9230
 

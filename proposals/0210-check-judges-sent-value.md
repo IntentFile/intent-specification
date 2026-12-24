@@ -1,6 +1,6 @@
 # A check still judges the value a request sends for a field a calculated action derives
 
-- **Status:** draft
+- **Status:** released in [1.21](../versions/1.21.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9079
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9226
 
