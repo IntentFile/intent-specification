@@ -1,4 +1,7 @@
-"""Helpers for a fold script: copy versions/<prev>.md, place each proposal's text, write <next>.md.
+"""Helpers for a fold script: load versions/<prev>/, place each proposal's text, write versions/<next>/.
+
+The fold edits ONE working document (see spec_files.py): the area files joined, every link a plain
+`](#anchor)`, a `<!--@file name.md: Title-->` line where each file starts. `write()` splits it back.
 
 Import from a throwaway fold script kept in the session scratchpad (never in the repo):
 
@@ -11,17 +14,20 @@ Import from a throwaway fold script kept in the session scratchpad (never in the
     f.write()
 
 Every edit asserts that its anchor occurs exactly once, so a wrong or ambiguous anchor fails
-loudly instead of landing in the wrong place. Re-running the script regenerates <next>.md from
-<prev>.md, so fix the script and run it again instead of patching the output by hand.
+loudly instead of landing in the wrong place. Re-running the script regenerates <next>/ from
+<prev>/, so fix the script and run it again instead of patching the output by hand.
 """
-import pathlib, re, textwrap
+import pathlib, re, sys, textwrap
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import spec_files
 
 
 class Fold:
     def __init__(self, root, prev, nxt):
         self.root = pathlib.Path(root)
         self.prev, self.next = prev, nxt
-        self.doc = (self.root / "versions" / f"{prev}.md").read_text()
+        self.doc = spec_files.load(self.root, prev)
 
     # ---- reading proposals
     def pfile(self, num):
@@ -108,6 +114,5 @@ class Fold:
             text, width - 2, break_long_words=False, break_on_hyphens=False))
 
     def write(self):
-        out = self.root / "versions" / f"{self.next}.md"
-        out.write_text(self.doc)
-        print("wrote", out, len(self.doc.splitlines()), "lines")
+        out, files = spec_files.write(self.root, self.next, self.doc)
+        print("wrote", out, len(files), "files,", len(self.doc.splitlines()), "lines")

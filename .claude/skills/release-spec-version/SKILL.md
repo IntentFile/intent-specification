@@ -1,11 +1,11 @@
 ---
 name: release-spec-version
-description: Cut a new version of the Intent File specification from the proposals merged since the last release - copy versions/<current>.md to versions/<next>.md, fold each proposal's Specification text in at its anchor, update Appendix A, write the version header, flip the proposal statuses, update the README, check it, and open the release PR. Use this whenever someone in the intent-specification repo asks to "create a new spec from the merged proposals", "cut 1.NN", "release the spec", "consolidate the proposals into a version", "fold the proposals", or asks what is waiting to be released - even if they don't say "release".
+description: Cut a new version of the Intent File specification from the proposals merged since the last release - copy versions/<current>/ to versions/<next>/ (one file per area, one version for all of them), fold each proposal's Specification text in at its anchor, update Appendix A, write the version header, flip the proposal statuses, update the README, check it, and open the release PR. Use this whenever someone in the intent-specification repo asks to "create a new spec from the merged proposals", "cut 1.NN", "release the spec", "consolidate the proposals into a version", "fold the proposals", or asks what is waiting to be released - even if they don't say "release".
 ---
 
 # Releasing a version of the Intent File specification
 
-A release is one pull request. It adds `versions/<next>.md` and changes nothing else in
+A release is one pull request. It adds `versions/<next>/` and changes nothing else in
 `versions/`. It carries every merged, unreleased proposal, and it reads as one coherent document,
 not as a stack of patches. `CONTRIBUTING.md` ("Releasing a version") is the policy. This skill is
 the working recipe and the traps behind it.
@@ -15,6 +15,7 @@ Bundled scripts (in `scripts/`, run from the repo root):
 | Script | What it does |
 | --- | --- |
 | `unreleased.py [REF]` | the current version, plus every proposal on `REF` (default `origin/main`) whose status is not `released in`, with its implementation link |
+| `spec_files.py` | a version directory as ONE working document and back: `load()` joins the area files, `write()` splits them, rewrites cross-file links and regenerates the table of contents |
 | `fold_lib.py` | a `Fold` class for your fold script: proposal-text extraction, anchor edits that assert exactly one match, Appendix row edits, header replacement, quoted-block rewrapping |
 | `check_version.py NEW [PREV [REF]]` | unresolved `#anchor` links, duplicate heading slugs, en dashes, proposal numbers, vendor names, and whether PREV is still identical to REF |
 
@@ -38,7 +39,7 @@ gh pr list --state open --search "spec: version in:title"
   saying so prominently in the PR (see the 1.19 PR, #288, for the "Read this first" table). By
   default, hold it back and tell the user.
 - **Check whether the current version was amended after it was cut**
-  (`git log origin/main -- versions/<current>.md`). Copying from `origin/main` carries those
+  (`git log origin/main -- versions/<current>`). Copying from `origin/main` carries those
   amendments forward, which is what you want.
 
 ## 2. Work in a worktree
@@ -70,13 +71,13 @@ insert:
 - **The anchor names a heading, table or Appendix row the document doesn't have.** Use the
   nearest real one and record it.
 
-Locate the anchors with `grep -n '^#\{2,5\} ' versions/<current>.md` and targeted greps for the
+Locate the anchors with `grep -n '^#\{2,5\} ' versions/<current>/*.md` and targeted greps for the
 quoted sentences.
 
 ## 4. Write the fold as a script, never by hand
 
 Keep a throwaway `fold.py` in the session scratchpad (not in the repo). It imports `fold_lib`,
-reads `versions/<current>.md`, applies every edit, and writes `versions/<next>.md`. It is
+loads `versions/<current>/`, applies every edit, and writes `versions/<next>/`. It is
 re-runnable: when something is wrong, fix the script and run it again, so the output is always
 "previous version + these edits".
 
@@ -90,6 +91,28 @@ Retyping drifts. Two traps:
   document's block already has one. Use `strip_normative_header`, then `unquote` + `quote_wrap`
   when you merge sentences into an existing block, so the result is reflowed to ~100 columns
   rather than left as one long line.
+
+### One version, many files, one working document
+
+A version is a directory: `README.md` (title, version header, table of contents) and one file per
+area. **One version number covers all of them.** A release copies every area file, changed or not,
+and no file is versioned on its own.
+
+The fold never edits those files one by one. `Fold` loads the directory as one working document
+(`spec_files.load`), and `Fold.write()` splits it back:
+
+- **Links stay plain.** In the working document, and in a proposal's text, a link is
+  `](#anchor)`. `write()` adds the file name where the target lives in another file. Never type
+  `reports.md#...` into a fold.
+- **A line `<!--@file reports.md: Reports-->` starts each area file.** Anchors and edits work
+  across those lines as if they were not there. Text placed before a marker line lands at the end
+  of the previous file, so anchor an insertion on the heading or sentence it belongs with.
+- **A new area file** is a new marker line inserted before the heading that opens it. Do this only
+  when an area has outgrown its file (about 8,000 words), and say so in the PR.
+- **Generated, never hand-edited:** each file's title and navigation line, and the README's table
+  of contents. `check_version.py` fails when a file on disk is not what `write()` produces.
+- **A link to another version** is written `](1.22.md)`; `write()` resolves it to the file or the
+  directory.
 
 ### What the document needs that the proposals don't say
 
@@ -136,18 +159,18 @@ A release with any exception cannot be called "opt-in" as a whole.
 
 ## 6. Flip statuses and update the README
 
-- Each folded proposal: `- **Status:** released in [<next>](../versions/<next>.md)`.
+- Each folded proposal: `- **Status:** released in [<next>](../versions/<next>/README.md)`.
 - `README.md`:
   1. The previous row's `current -` becomes `superseded -`.
   2. Add a row for `<next>`, `current -`, in the same "adds ... ; states precisely: ..." form, with
      a `([proposal](proposals/<file>))` link after each item.
-  3. `(currently versions/<current>.md)` moves to `<next>`.
+  3. `(currently versions/<current>/)` moves to `<next>`.
   4. Afterwards, confirm that every `proposals/...` link in the README exists.
 
 ## 7. Check
 
 ```bash
-python3 .claude/skills/release-spec-version/scripts/check_version.py versions/<next>.md versions/<current>.md
+python3 .claude/skills/release-spec-version/scripts/check_version.py versions/<next> versions/<current>
 git diff --stat origin/main
 ```
 
@@ -156,11 +179,12 @@ Every check must pass:
 - 0 unresolved links
 - no duplicate slugs
 - no en dashes, proposal numbers or vendor names
+- every file as generated (titles, navigation lines, cross-file links, table of contents)
 - the previous version identical to `origin/main`
 
 The diff should show only:
 
-- the new version file
+- the new version directory
 - `README.md`
 - the folded proposals, with only their status lines changed
 
