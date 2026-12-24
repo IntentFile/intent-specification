@@ -1,6 +1,6 @@
 # A picker narrowed by several triggers - `dependsOn` as a list on a relation
 
-- **Status:** draft
+- **Status:** released in [1.26](../versions/1.26/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9619
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9677
 

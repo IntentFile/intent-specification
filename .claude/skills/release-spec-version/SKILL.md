@@ -33,15 +33,12 @@ gh pr list --state open --search "spec: version in:title"
   because force-pushes are refused.
 - **Merged proposals keep their `draft` status** (sometimes `proposed`). Only the release flips
   it. "Unreleased" therefore means any status that doesn't read `released in`.
-- **Check each implementation.** For every linked `eclipse-dirigible/dirigible` PR, run
-  `gh pr view <n> -R eclipse-dirigible/dirigible --json state,mergedAt`. "Already implemented"
-  in the Implementation line counts as merged. If an implementation is open or was closed
-  unmerged, it is the maintainers' call whether to fold that proposal now. Fold it only after
-  saying so prominently in the PR (see the 1.19 PR, #288, for the "Read this first" table). By
-  default, hold it back and tell the user.
+- **An open implementation does not hold a proposal back.** A proposal merged on `main` is folded
+  whether or not its linked `eclipse-dirigible/dirigible` PR or issue is merged. Don't spend the
+  release checking them. If you happen to know one is open, say so in one line of the PR.
 - **Look at the website's open PRs** (`gh pr list -R IntentFile/intentfile.github.io`). Each
   proposal has a website PR that documents it. The ones for the proposals you fold are merged as
-  part of this release (step 9); the ones for proposals you hold back stay open.
+  part of this release (step 9); the rest stay open.
 - **Check whether the current version was amended after it was cut**
   (`git log origin/main -- versions/<current>`). Copying from `origin/main` carries those
   amendments forward, which is what you want.
@@ -207,7 +204,7 @@ Push the branch and open the PR against `main`. Model the body on #344 (1.20) an
 
 - **Version <next>.** What was copied, how many proposals, that the previous file is
   byte-identical, that the statuses and README moved, and whether anything is left unreleased.
-- **Implementations.** A table of proposal, construct and implementation PR with its state.
+- **Implementations.** A table of proposal, construct and implementation link, as the proposals give it.
 - **Folded.** A table of proposal and "where in <next>", precise enough for a reviewer to find
   each site. Then the Appendix A rows added and amended, with the count. Count them from the diff
   (`grep -c '^| \['` on both files) rather than from memory.
@@ -245,8 +242,8 @@ it. Work in a worktree of the website repository, off its `origin/main`.
    keep both clauses.
 2. **A proposal with no website PR** is not documented yet. Write its page text from the version
    you just folded, in the page named like the area file that holds it.
-3. **Leave the PRs of held-back proposals open.** A website PR whose proposal is not in this
-   release is not merged by it.
+3. **Only this release's proposals.** A website PR whose proposal is not merged in the
+   specification yet stays open.
 4. **Move the version**, in one website PR: line 8 of `docs/spec/index.md` (the version and the
    link to `versions/<next>`), and the nav badge in `docs/.vitepress/config.mjs`.
 5. **Check**: `npm run docs:build` passes, and `website_prs.py` prints `0 to do`.
