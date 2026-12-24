@@ -1,6 +1,6 @@
 # A register lookup as of a date: the newest row on or before it
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/7916
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9676
 

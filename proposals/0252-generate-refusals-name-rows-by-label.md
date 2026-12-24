@@ -1,6 +1,6 @@
 # A create-from's refusals name a record by its label, not its key
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9548
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9587
 - **Amends:** [0148 - a refused create-from is in the reader's language](0148-create-from-refusals-translated.md), [0137 - generates items from a report](0137-generates-items-from-report.md)

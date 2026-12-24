@@ -1,6 +1,6 @@
 # A share link that follows its document to the re-published copy - `serves:` under `share:`
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9566
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9681
 - **Depends on:** [0144](0144-share-link.md) (`share:` on an entity)

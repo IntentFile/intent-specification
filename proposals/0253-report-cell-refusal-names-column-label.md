@@ -1,6 +1,6 @@
 # A report-driven create-from names a refused cell's column by the report's label
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9588
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9589
 - **Amends:** [0137 - generates items from a report](0137-generates-items-from-report.md)

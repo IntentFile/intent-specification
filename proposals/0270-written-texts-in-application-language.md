@@ -1,6 +1,6 @@
 # A text a posting or a create-from writes into a record is written in the application's language
 
-- **Status:** proposed
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9697
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9704
 

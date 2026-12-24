@@ -1,6 +1,6 @@
 # A report value that does not read as its type is refused in the reader's language, naming the input by its label
 
-- **Status:** draft
+- **Status:** released in [1.25](../versions/1.25/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9542
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9586
 - **Amends:** [0175 - every refusal from the catalog](0175-every-refusal-from-the-catalog.md)
