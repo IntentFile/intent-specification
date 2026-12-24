@@ -1,6 +1,6 @@
 # A following to-one follows a changed input on an update, unless its record is the user's own
 
-- **Status:** draft
+- **Status:** released in [1.26](../versions/1.26/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9634
 - **Implementation:** https://github.com/eclipse-dirigible/dirigible/pull/9716
 - **Builds on:** [0238 - a to-one that follows a lookup](0238-relation-follows.md) and

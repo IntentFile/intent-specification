@@ -1,6 +1,6 @@
 # A balance report reads the lines up to the end of its window - an account used only later is not listed
 
-- **Status:** draft
+- **Status:** released in [1.26](../versions/1.26/README.md)
 - **Issue:** https://github.com/eclipse-dirigible/dirigible/issues/9243
 - **Implementation:** pending
 - **Builds on:** `kind: balance` (1.0), proposal 0040 (`correspondence`)
