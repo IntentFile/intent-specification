@@ -46,6 +46,9 @@ A record the caller sends is stored, as before.
 
 ## Edge rules
 
+- **A form that shows the relation without previewing it** (0238 allows one) holds the stored record,
+  and sending it back would read as a pick. Such a form sends the relation empty when the user did not
+  pick it in this edit and its input changed, so that the write decides.
 - **What a record gives includes its fallback.** A stored record equal to `otherwise`, where the stored
   input gives nothing, was followed.
 - **Each relation is judged by its own input.** For a `<to-one>.<to-one>` relation the input is the
@@ -100,5 +103,11 @@ left out, a write MUST keep the stored record when the input the relation follow
 when the stored record differs from what the stored input gives at the time of the write - its
 `otherwise` record included. In every other case the write MUST store what the changed input gives:
 the matching record, the `otherwise` record, or none. For a `<to-one>.<to-one>` relation the input is
-the relation it reads through, as this write stores it. A `required` relation left without a record
-MUST be refused as a missing required value.
+the relation it reads through, as this write stores it. An input the write does not take from the
+caller (`readOnly`, `number`) MUST be judged by the value it stores. Records stored before this rule
+are not repaired: one that differs from what its input gives counts as the user's own. A `required`
+relation left without a record
+MUST be refused as a missing required value. A generated form that does not preview a
+following relation MUST send it empty on an update that changes its input, unless the user picked the
+record in that edit; it MUST send a record the user picked, and SHOULD send the stored one while the
+input is unchanged.
