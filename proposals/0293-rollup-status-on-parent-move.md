@@ -15,7 +15,7 @@ reads issued with everything paid until some later payment, which may never come
 
 ## The proposed shape
 
-No new key. The roll-up's status follows the parent's own moves as well as its children's changes.
+No new key. The roll-up's status also follows a move of the parent out of a status it leaves alone.
 
 ## Expected behaviour
 
@@ -28,8 +28,10 @@ No new key. The roll-up's status follows the parent's own moves as well as its c
 
 ## Edge rules
 
-- Only the move into the roll-up's band is made on a parent's move. A parent the author moves into
-  `statusWhenFull` or `statusWhenPartial` stays there; money leaving is decided by the children's changes, as before.
+- Only a move OUT of a status the roll-up leaves alone hands the parent to the roll-up. A move out of
+  `statusWhenFull` or `statusWhenPartial` - a paid order shipped - stays as the author made it, as does a move into
+  one of them.
+- Only the move into the roll-up's band is made; money leaving is decided by the children's changes, as before.
 - A parent moved into another kept status keeps it.
 
 ## Alternatives
@@ -46,19 +48,20 @@ status changes.
 
 **Anchor:** Totals > rollups, the paragraph on `status` and `statusKeeps` (proposal 0287).
 
-The roll-up also decides the parent's status when the parent itself moves. A parent moved from a status the roll-up
-leaves alone into one it may move from is moved into the status its sum selects at once, and the status it was moved
-into is remembered as the one to restore at zero. A move of the parent into one of the roll-up's own statuses is left
-as the author made it.
+The roll-up also decides the parent's status when the parent itself moves out of a status the roll-up leaves alone. A
+parent moved from such a status into one the roll-up may move from is moved into the status its sum selects at once,
+and the status it was moved into is remembered as the one to restore at zero. Any other move of the parent - out of or
+into one of the roll-up's own statuses - is left as the author made it.
 
 > **Normative.**
-> When the parent's status changes into a status the roll-up may move from and the sum selects `statusWhenFull` or
-> `statusWhenPartial`, the roll-up MUST move the parent into the selected status without waiting for a change of a
-> child, and MUST remember the status it displaced. A roll-up MUST NOT move a parent out of `statusWhenFull` or
-> `statusWhenPartial` because the parent itself moved.
+> When the parent's status changes from a status the roll-up leaves alone into a status the roll-up may move from, and
+> the sum selects `statusWhenFull` or `statusWhenPartial`, the roll-up MUST move the parent into the selected status
+> without waiting for a change of a child, and MUST remember the status it displaced. A roll-up MUST NOT change the
+> parent's status because the parent moved out of `statusWhenFull` or `statusWhenPartial`, nor move it out of them
+> because the parent itself moved.
 
 ## DSL index
 
 | Construct | Where | Since |
 | --- | --- | --- |
-| `rollups[].status` on a parent move | Totals > rollups | proposal 0293 |
+| `rollups[].status` on a parent move out of a kept status | Totals > rollups | proposal 0293 |
